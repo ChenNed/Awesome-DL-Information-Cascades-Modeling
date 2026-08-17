@@ -1,3 +1,5 @@
+
+
 # Paper List of Deep Learning-based Information Diffusion Modeling
 
 Contributed by [Xueqin Chen](https://scholar.google.com/citations?user=6F-iHFsAAAAJ&hl=zh-CN) from University of Electronic Science and Technology of China (UESTC) and Leiden University. Thanks for [Xovee](https://github.com/Xovee)'s suggestion for improvements!
@@ -90,7 +92,7 @@ ECMLPKDD 2020. [paper](https://arxiv.org/pdf/2006.05169.pdf)
 *Sylvain Lamprier.*
  arXiv 2018. [paper](https://arxiv.org/pdf/1812.10962.pdf)
 1. **Topological recurrent neural network for diffusion prediction.**
-*Jia Wang, Vincent W Zheng, ZeminLiu, and Kevin Chen-Chuan Chang.*
+*Jia Wang, Vincent W Zheng, Zemin Liu, and Kevin Chen-Chuan Chang.*
  ICDM 2017. [paper](https://arxiv.org/pdf/1711.10162.pdf)  [code](https://github.com/vwz/topolstm)
 1. **Cascade dynamics modeling with attention-based recurrent neural network.**
 *Yongqing Wang, Huawei Shen, Shenghua Liu, Jinhua Gao, and Xueqi Cheng.*
@@ -144,11 +146,11 @@ ECMLPKDD 2020. [paper](https://arxiv.org/pdf/2006.05169.pdf)
    INFOCOM 2020. [paper](https://ieeexplore.ieee.org/document/9155349)
 
 15. **A Heterogeneous Dynamical Graph Neural Networks Approach to Quantify Scientific Impact.**
-   *Fan Zhou, Xovee Xu, Ce Li, Goce Trajcevski, Ting Zhong and Kunpeng Zhang.*
+   *Fan Zhou, Xovee Xu, Ce Li, Goce Trajcevski, Ting Zhong and Kunpeng Zhang.*
    arXiv 2020. [paper](https://xovee.cn/archive/paper/arXiv_20_HDGNN_Xovee.pdf) [code](https://github.com/Xovee/hdgnn)
 
 16. **CasFlow: Exploring Hierarchical Structures and Propagation Uncertainty for Cascade Prediction.**
-   *Fan Zhou, Xovee Xu, Kunpeng Zhang, Siyuan Liu and Goce Trajcevski.*
+   *Fan Zhou, Xovee Xu, Kunpeng Zhang, Siyuan Liu and Goce Trajcevski.*
    arXiv 2020. [paper]() [code](https://github.com/Xovee/casflow)
 
 17. **Continual Information Cascade Learning.**
@@ -235,8 +237,3 @@ IJCAI 2019. [paper](https://www.ijcai.org/proceedings/2019/0560.pdf) [code](http
 1. **CRPP: Competing Recurrent Point Process for Modeling Visibility Dynamics in Information Diffusion.**
 *Avirup Saha, Bidisha Samanta, Niloy Ganguly.*
  CIKM 2018. [paper](https://dl.acm.org/doi/abs/10.1145/3269206.3271726)  [code](https://github.com/ASCARATHIRA/CRPP)
-
-
-
-
-
